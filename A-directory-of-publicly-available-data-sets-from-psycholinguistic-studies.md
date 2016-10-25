@@ -29,3 +29,9 @@ Entries are separated by a horzontal rule (`---`).
 **Link:** https://github.com/bnicenboim/papers/tree/master/NicenboimEtAl2016.%20When%20High-Capacity%20Readers%20Slow%20Down%20and%20Low-Capacity%20Readers%20Speed%20Up:%20Working%20Memory%20and%20Locality%20Effects
 
 ---
+
+**Reference:** Lau, J. H., Clark, A., & Lappin, S. (2016). Grammaticality, Acceptability, and Probability: A Probabilistic View of Linguistic Knowledge. Cognitive Science. http://dx.doi.org/10.1111/cogs.12414
+
+**Type of data:** Acceptability judgments, English
+
+**Link:** http://www.dcs.kcl.ac.uk/staff/lappin/smog/?page=research
