@@ -2,7 +2,7 @@ A directory of publicly available data sets from psycholinguistic studies.  At t
 
 **Who can contribute:**  Anyone can contribute their own data sets or add information about other people’s data sets if there is a link, the data was published with the author’s consent, and there is a publication that describes the data.
 
-**How to contribute:** [Click here to edit](https://github.com/tmalsburg/PsychlingDatasets/edit/master/README.md) this page.  Editing requires that you have a Github account.  [Markdown](https://guides.github.com/features/mastering-markdown/) is used for formatting.  Before submitting your contribution, write a one-sentence summary of what you changed.
+**How to contribute:** Click the button labeled “Edit” at the top right of this page.  Editing requires that you have a Github account.  [Markdown](https://guides.github.com/features/mastering-markdown/) is used for formatting.  Before saving the document, add a one-sentence summary of what you changed in the field labeled “Edit Message.”
 
 **Structure of this document:** We’ll start with a simple list of data sets and will evolve this into something more organized as the list grows.  However, for each entry please provide at least the following information:
 
@@ -13,6 +13,7 @@ A directory of publicly available data sets from psycholinguistic studies.  At t
 Entries are separated by a horzontal rule (`---`).
 
 ## Entries
+
 **Reference:** Nicenboim, B., Vasishth, S., Gattei, C., Sigman, M., & Kliegl, R. (2015). Working memory differences in long-distance dependency resolution. Frontiers in Psychology.  http://dx.doi.org/10.3389/fpsyg.2015.00312
 
 **Type of data:** Eye-tracking, self-paced reading, working memory capacity, Spanish
