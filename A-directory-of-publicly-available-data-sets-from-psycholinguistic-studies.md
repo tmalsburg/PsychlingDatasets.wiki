@@ -35,3 +35,12 @@ Entries are separated by a horzontal rule (`---`).
 **Type of data:** Acceptability judgments, English
 
 **Link:** http://www.dcs.kcl.ac.uk/staff/lappin/smog/?page=research
+
+---
+
+**Reference:** Enochson, K., & Culbertson, J. (2015). Collecting Psycholinguistic Response Time Data Using Amazon Mechanical Turk. PLoS ONE, 10(3), e0116946. http://doi.org/10.1371/journal.pone.0116946
+
+**Type of data:** Self-paced reading, English, Mechanical Turk
+
+
+**Link:** http://mars.gmu.edu/handle/1920/9116
