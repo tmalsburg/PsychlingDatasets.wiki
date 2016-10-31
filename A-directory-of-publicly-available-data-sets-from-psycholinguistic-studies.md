@@ -26,6 +26,14 @@ Entries are separated by a horzontal rule (`---`).
 
 ## Entries
 
+**Reference:** Schotter, E. R., Tran, R., & Rayner, K. (2014). Don’t believe what you read (only once): Comprehension is supported by regressions during reading. Psychological Science, 25(6), 1218–1226. http://dx.doi.org/10.1177/0956797614531148
+
+**Type of data:** eye-tracking, reading, stimuli, English, garden-pathing
+
+**Link:** http://library.ucsd.edu/dc/object/bb4916286v 
+
+---
+
 **Reference:** White, A. S. & K. Rawlins. (2016). [A computational model of S-selection](http://journals.linguisticsociety.org/proceedings/index.php/SALT/article/view/26.641). In *Semantics and Linguistic Theory* 26, 641-663. Ithaca, NY: CLC Publications.
 
 **Type of data:** acceptability judgments 
