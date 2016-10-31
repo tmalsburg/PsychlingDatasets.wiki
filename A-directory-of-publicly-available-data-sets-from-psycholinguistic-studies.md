@@ -26,6 +26,14 @@ Entries are separated by a horzontal rule (`---`).
 
 ## Entries
 
+**Reference:** Schmalz, X., Robidoux, S., Castles, A., Coltheart, M., Marinus, E. (preprint): German and English bodies: No evidence for cross-linguistic differences in preferred grain size.
+
+**Type of data:** lexical decision times, English, German
+
+**Link:** https://osf.io/myfk3/
+
+---
+
 **Reference:** Nicenboim, B., Vasishth, S., Gattei, C., Sigman, M., & Kliegl, R. (2015). Working memory differences in long-distance dependency resolution. Frontiers in Psychology.  http://dx.doi.org/10.3389/fpsyg.2015.00312
 
 **Type of data:** Eye-tracking, self-paced reading, working memory capacity, Spanish
@@ -232,11 +240,3 @@ Entries are separated by a horzontal rule (`---`).
 **Type of data:** Computational Modeling
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
-
----
-
-**Reference:*** Schmalz, X., Robidoux, S., Castles, A., Coltheart, M., Marinus, E. (preprint): German and English bodies: No evidence for cross-linguistic differences in preferred grain size.
-
-**Type of data:** lexical decision times, English, German
-
-**Link:** https://osf.io/myfk3/
