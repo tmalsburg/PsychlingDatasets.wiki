@@ -1,4 +1,4 @@
-A directory of publicly available data sets from psycholinguistic studies.  At this time fairly empty.
+A directory of publicly available data sets from psycholinguistic studies.  At this time anything else than complete.
 
 **Who can contribute:**  Anyone can contribute their own data sets or add information about other people’s data sets if there is a link, the data was published with the author’s consent, and there is a publication that describes the data.
 
