@@ -18,6 +18,9 @@ List of data types (feel free to extend if necessary):
 * code (simulation)
 * speed-accuracy tradeoff
 * stimuli 
+* working-memory capacity
+* rapid automatized naming
+* language: Spanish, German, English, ...
 
 Entries are separated by a horzontal rule (`---`).
 
