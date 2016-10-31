@@ -26,6 +26,14 @@ Entries are separated by a horzontal rule (`---`).
 
 ## Entries
 
+**Reference:** von der Malsburg, T., & Angele, B. (2016). False positives and other statistical errors in standard analyses of eye movements in reading. Journal of Memory and Language, (in press).
+
+**Type of data:** eye-tracking, reading, code (simulation, data analysis)
+
+**Link:** https://github.com/tmalsburg/MalsburgAngele2016JML
+
+‐--
+
 **Reference:** Schotter, E. R., Tran, R., & Rayner, K. (2014). Don’t believe what you read (only once): Comprehension is supported by regressions during reading. Psychological Science, 25(6), 1218–1226. http://dx.doi.org/10.1177/0956797614531148
 
 **Type of data:** eye-tracking, reading, stimuli, English, garden-pathing
