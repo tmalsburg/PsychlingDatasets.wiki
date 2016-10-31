@@ -32,7 +32,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Link:** https://github.com/tmalsburg/MalsburgAngele2016JML
 
-‐--
+---
 
 **Reference:** Schotter, E. R., Tran, R., & Rayner, K. (2014). Don’t believe what you read (only once): Comprehension is supported by regressions during reading. Psychological Science, 25(6), 1218–1226. http://dx.doi.org/10.1177/0956797614531148
 
