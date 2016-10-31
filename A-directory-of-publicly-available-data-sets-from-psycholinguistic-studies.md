@@ -232,3 +232,11 @@ Entries are separated by a horzontal rule (`---`).
 **Type of data:** Computational Modeling
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
+
+---
+
+**Reference:*** Schmalz, X., Robidoux, S., Castles, A., Coltheart, M., Marinus, E. (preprint): German and English bodies: No evidence for cross-linguistic differences in preferred grain size.
+
+**Type of data:** lexical decision times, English, German
+
+**Link:** https://osf.io/myfk3/
