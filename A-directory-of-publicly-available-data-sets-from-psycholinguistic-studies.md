@@ -10,6 +10,15 @@ A directory of publicly available data sets from psycholinguistic studies.  At t
 1. Type of data (e.g., self-paced reading, grammaticality judgments, language, …)
 1. URL of the data set
 
+List of data types (feel free to extend if necessary):
+* eye-tracking
+* self-paced reading
+* grammaticality judgments
+* code (data analysis)
+* code (simulation)
+* speed-accuracy tradeoff
+* stimuli 
+
 Entries are separated by a horzontal rule (`---`).
 
 ## Entries
