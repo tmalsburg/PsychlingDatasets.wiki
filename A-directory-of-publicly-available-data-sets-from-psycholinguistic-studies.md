@@ -26,6 +26,14 @@ Entries are separated by a horzontal rule (`---`).
 
 ## Entries
 
+**Reference:** White, A. S. & K. Rawlins. (2016). [A computational model of S-selection](http://journals.linguisticsociety.org/proceedings/index.php/SALT/article/view/26.641). In *Semantics and Linguistic Theory* 26, 641-663. Ithaca, NY: CLC Publications.
+
+**Type of data:** acceptability judgments 
+
+**Link:** https://github.com/aaronstevenwhite/MegaAttitudeProject
+
+---
+
 **Reference:** Schmalz, X., Robidoux, S., Castles, A., Coltheart, M., Marinus, E. (preprint): German and English bodies: No evidence for cross-linguistic differences in preferred grain size.
 
 **Type of data:** lexical decision times, English, German
