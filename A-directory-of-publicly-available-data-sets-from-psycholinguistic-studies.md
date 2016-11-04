@@ -159,7 +159,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:**
 
-**Link:**
+**Link:** http://www.ling.uni-potsdam.de/~vasishth/code/HofmeisterVasishth2014.zip
 
 ---
 
@@ -207,7 +207,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** Self-Paced Reading, Eye Tracking
 
-**Link:**
+**Link:** http://www.ling.uni-potsdam.de/~vasishth/code/BarteketalJEP2011data.zip
 
 ---
 
@@ -239,7 +239,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** Eye Tracking
 
-**Link:** 
+**Link:** http://www.ling.uni-potsdam.de/~vasishth/code/JEMRSurprisal.zip 
 
 ---
 
