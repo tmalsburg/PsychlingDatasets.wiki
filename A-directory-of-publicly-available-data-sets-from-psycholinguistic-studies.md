@@ -111,7 +111,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Patil, U., Hanne, S., Burchert, F., De Bleser, R., & Vasishth, S. (2016). A computational evaluation of sentence comprehension deficits in aphasia. Cognitive Science, 40. http://onlinelibrary.wiley.com/doi/10.1111/cogs.12250/abstract;jsessionid=4D66BEAD359E8F97604C5BB0E7A9BC18.f04t04
 
-**Type of data:** computational model, code (data analysis)
+**Type of data:** computational model, code (data analysis), German
 
 **Link:** http://cogsci.uni-osnabrueck.de/~upatil/src/Patil-EtAl-2014-AphasiaModels.zip
 
@@ -143,7 +143,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Frank, S. L., Trompenaars, T., & Vasishth, S. (2015). Cross-linguistic differences in processing double-embedded relative clauses: Working-memory constraints or language statistics?. Cognitive Science.
 
-**Type of data:** self-paced reading, code (data analysis)
+**Type of data:** self-paced reading, code (data analysis), Dutch, English, German
 
 **Link:** https://github.com/vasishth/StanJAGSexamples/tree/master/FrankEtAlCogSci2015 
 
@@ -151,7 +151,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Logačev, P., & Vasishth, S. (2015). A Multiple-Channel Model of Task-Dependent Ambiguity Resolution in Sentence Comprehension. Cognitive Science. 
 
-**Type of data:** self-paced reading, code (data analysis)
+**Type of data:** self-paced reading, code (data analysis), German
 
 **Link:** https://github.com/plogacev/manuscript_LogacevVasishth_CogSci_SMCM
 
@@ -191,7 +191,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** McCurdy, K., Kentner, G., & Vasishth. S. (2013). Implicit prosody and contextual bias in silent reading. Journal of Eye Movement Research, 6(2). 
 
-**Type of data:** eye-tracking, code (data analysis)
+**Type of data:** eye-tracking, code (data analysis), German
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/McCurdyetalJEMRdata.zip
 
@@ -199,7 +199,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Vasishth, S., Shaher, R., & Srinivasan, N. (2012). The role of clefting, word order and given-new ordering in sentence comprehension: Evidence from Hindi. Journal of South Asian Linguistics. 
 
-**Type of data:** code (data analysis) 
+**Type of data:** code (data analysis), Hindi  
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/VasishthShaherSrinivasan2012JSAL.zip
 
@@ -215,7 +215,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Chen, Z., Jäger, L., & Vasishth, S. (2011). How structure sensitive is the parser? Evidence from Mandarin Chinese. Empirical approaches to linguistic theory: Studies of meaning and structure, Studies in Generative Grammar, Mouton de Gruyter. 
 
-**Type of data:** self-paced reading, code (data analysis)
+**Type of data:** self-paced reading, code (data analysis), Chinese
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/Chenetal2010LingEvidence.zip
 
@@ -223,7 +223,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Vasishth, S., Suckow, K., Lewis, R. L., & Kern, S. (2011). Short-term forgetting in sentence comprehension: Crosslinguistic evidence from head-final structures. Language and Cognitive Processes, 25(4). 
 
-**Type of data:** self-paced reading, eye-tracking, code (data analysis)  
+**Type of data:** self-paced reading, eye-tracking, code (data analysis), German, English   
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/VSLK_LCP.zip
 
@@ -231,7 +231,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Beck, S., & Vasishth, S. (2009). Multiple Focus. Journal of Semantics.
 
-**Type of data:** code (data analysis)
+**Type of data:** code (data analysis), English
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/BeckVasishthJoS2009.zip
 
@@ -239,7 +239,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Boston, M. F., Hale, J. T., Patil, U., Kliegl, R., & Vasishth, S. (2008). Parsing costs as predictors of reading difficulty: An evaluation using the Potsdam Sentence Corpus. Journal of Eye Movement Research, 2(1).
 
-**Type of data:** eye-tracking, code (data analysis) 
+**Type of data:** eye-tracking, code (data analysis), German 
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/JEMRSurprisal.zip 
 
@@ -247,7 +247,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Vasishth, S., Bruessow, S., Lewis, R. L., & Drenhaus, H. (2008). Processing Polarity: How the ungrammatical intrudes on the grammatical. Cognitive Science, 32(4). 
 
-**Type of data:** eye-tracking, computational model
+**Type of data:** eye-tracking, computational model, German
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/VasishthBruessowetal2008CogSci.zip
 
@@ -255,7 +255,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Vasishth, S., & Lewis, R. L. (2006). Argument-head distance and processing complexity: Explaining both locality and antilocality effects. Language, 82(4). 
 
-**Type of data:** self-paced reading
+**Type of data:** self-paced reading, Hindi
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/VasishthLewis2006.zip
 
