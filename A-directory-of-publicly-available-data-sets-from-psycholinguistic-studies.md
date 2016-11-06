@@ -20,6 +20,8 @@ List of data types (feel free to extend if necessary):
 * stimuli 
 * working-memory capacity
 * rapid automatized naming
+* computational model
+* reading (times) 
 * language: Spanish, German, English, ...
 
 Entries are separated by a horzontal rule (`---`).
@@ -60,7 +62,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Nicenboim, B., Vasishth, S., Gattei, C., Sigman, M., & Kliegl, R. (2015). Working memory differences in long-distance dependency resolution. Frontiers in Psychology.  http://dx.doi.org/10.3389/fpsyg.2015.00312
 
-**Type of data:** Eye-tracking, self-paced reading, working memory capacity, Spanish
+**Type of data:** eye-tracking, self-paced reading, working memory capacity, Spanish
 
 **Link:** https://github.com/bnicenboim/papers/tree/master/NicenboimEtAl2015.%20Working%20memory%20differences%20in%20long-distance%20dependency%20resolution
 
@@ -68,7 +70,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Nicenboim, B., Logačev, P., Gattei, C., & Vasishth, S. (2016). When high-capacity readers slow down and low-capacity readers speed up: Working memory and locality effects. Frontiers in psychology, 7.http://dx.doi.org/10.3389/fpsyg.2016.00280
 
-**Type of data:** Self-paced reading, working memory capacity, Spanish, German
+**Type of data:** self-paced reading, working memory capacity, Spanish, German
 
 **Link:** https://github.com/bnicenboim/papers/tree/master/NicenboimEtAl2016.%20When%20High-Capacity%20Readers%20Slow%20Down%20and%20Low-Capacity%20Readers%20Speed%20Up:%20Working%20Memory%20and%20Locality%20Effects
 
@@ -93,7 +95,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Logačev, P., & Vasishth, S. (2016). Understanding underspecification: A comparison of two computational implementations. Quarterly Journal of Experimental Psychology, 69(5). http://www.tandfonline.com/doi/full/10.1080/17470218.2015.1134602
 
-**Type of data:** Computational Modelling 
+**Type of data:** computational model, code (data analysis) 
 
 **Link:** https://github.com/plogacev/manuscript_LogacevVasishth_TQJEP_Underspecification
 
@@ -101,7 +103,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Nicenboim, B., & Vasishth, S. (2016). Statistical methods for linguistic research: Foundational Ideas - Part II. Language and Linguistics Compass. In Press.
 
-**Type of data:** Statistics
+**Type of data:** code (data analysis)
 
 **Link:** https://github.com/vasishth/NicenboimVasishthPart2
 
@@ -109,7 +111,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Patil, U., Hanne, S., Burchert, F., De Bleser, R., & Vasishth, S. (2016). A computational evaluation of sentence comprehension deficits in aphasia. Cognitive Science, 40. http://onlinelibrary.wiley.com/doi/10.1111/cogs.12250/abstract;jsessionid=4D66BEAD359E8F97604C5BB0E7A9BC18.f04t04
 
-**Type of data:** Computational Modeling, Aphasia
+**Type of data:** computational model, code (data analysis)
 
 **Link:** http://cogsci.uni-osnabrueck.de/~upatil/src/Patil-EtAl-2014-AphasiaModels.zip
 
@@ -117,7 +119,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Patil, U., Vasishth, S., & Lewis, R. L. (2016). Retrieval interference in syntactic processing: The case of reflexive binding in English. Frontiers in Psychology. http://journal.frontiersin.org/article/10.3389/fpsyg.2016.00329/full
 
-**Type of data:** Computational Modeling 
+**Type of data:** computational model, code (data analysis), English
 
 **Link:** http://cogsci.uni-osnabrueck.de/~upatil/src/Reflexives-Data-Analysis.zip
 
@@ -125,7 +127,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Safavi, M. S., Husain, S., & Vasishth, S. (2016). Dependency resolution difficulty increases with distance in Persian separable complex predicates: Implications for expectation and memory-based accounts. Frontiers in Psychology, 7. http://journal.frontiersin.org/article/10.3389/fpsyg.2016.00403/full
 
-**Type of data:** Self-Paced Reading, Eye Tracking
+**Type of data:** self-paced reading, eye-tracking, code (data analysis), Persian 
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/SafaviEtAl2016DataCode.zip
 
@@ -133,7 +135,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Vasishth, S., & Nicenboim, B. (2016). Statistical Methods for Linguistic Research: Foundational Ideas – Part I. Language and Linguistics Compass, 10(8). http://onlinelibrary.wiley.com/doi/10.1111/lnc3.12201/abstract
 
-**Type of data:** Statistics 
+**Type of data:** code (simulation, data analysis)
 
 **Link:** https://github.com/vasishth/VasishthNicenboimPart1
 
@@ -141,7 +143,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Frank, S. L., Trompenaars, T., & Vasishth, S. (2015). Cross-linguistic differences in processing double-embedded relative clauses: Working-memory constraints or language statistics?. Cognitive Science.
 
-**Type of data:** Self-Paced Reading
+**Type of data:** self-paced reading, code (data analysis)
 
 **Link:** https://github.com/vasishth/StanJAGSexamples/tree/master/FrankEtAlCogSci2015 
 
@@ -149,7 +151,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Logačev, P., & Vasishth, S. (2015). A Multiple-Channel Model of Task-Dependent Ambiguity Resolution in Sentence Comprehension. Cognitive Science. 
 
-**Type of data:** Simulations
+**Type of data:** self-paced reading, code (data analysis)
 
 **Link:** https://github.com/plogacev/manuscript_LogacevVasishth_CogSci_SMCM
 
@@ -157,7 +159,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Hofmeister, P., & Vasishth, S. (2014). Distinctiveness and encoding effects in online sentence comprehension.
 
-**Type of data:**
+**Type of data:** self-paced reading, code (data analysis), English 
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/HofmeisterVasishth2014.zip
 
@@ -165,7 +167,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Husain, S., Vasishth, S., & Srinivasan, N. (2014). Strong Expectations Cancel Locality Effects: Evidence from Hindi. PLoS ONE, 9(7). 
 
-**Type of data:** Self-Paced Reading
+**Type of data:** self-paced reading, code (data analysis), Hindi 
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/HusainEtAl2014PLoSONE.zip
 
@@ -173,7 +175,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Vasishth, S., Chen, Z., Li, Q., & Guo, G. (2013). Processing Chinese Relative Clauses: Evidence for the Subject-Relative Advantage. PLoS ONE, 8(10).
 
-**Type of data:** Self-Paced Reading
+**Type of data:** self-paced reading, code (data analysis), Chinese
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/PLoSOneVasishthetaldata.zip
 
@@ -181,7 +183,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Keshtiari, N., & Vasishth, S. (2013). Reactivation of antecedents by overt vs null pronouns: Evidence from Persian.
 
-**Type of data:** Self-Paced Reading 
+**Type of data:** self-paced reading, Persian 
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/KeshtiariVasishthJLM2013.zip
 
@@ -189,7 +191,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** McCurdy, K., Kentner, G., & Vasishth. S. (2013). Implicit prosody and contextual bias in silent reading. Journal of Eye Movement Research, 6(2). 
 
-**Type of data:** Eye Tracker
+**Type of data:** eye-tracking, code (data analysis)
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/McCurdyetalJEMRdata.zip
 
@@ -197,7 +199,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Vasishth, S., Shaher, R., & Srinivasan, N. (2012). The role of clefting, word order and given-new ordering in sentence comprehension: Evidence from Hindi. Journal of South Asian Linguistics. 
 
-**Type of data:** 
+**Type of data:** code (data analysis) 
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/VasishthShaherSrinivasan2012JSAL.zip
 
@@ -205,7 +207,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Bartek, B., Lewis, R. L., Vasishth, S., & Smith, M. (2011) In Search of On-line Locality Effects in Sentence Comprehension. Journal of Experimental Psychology: Learning, Memory and Cognition, 37(5). 
 
-**Type of data:** Self-Paced Reading, Eye Tracking
+**Type of data:** self-paced reading, eye-tracking, code (data analysis)
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/BarteketalJEP2011data.zip
 
@@ -213,7 +215,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Chen, Z., Jäger, L., & Vasishth, S. (2011). How structure sensitive is the parser? Evidence from Mandarin Chinese. Empirical approaches to linguistic theory: Studies of meaning and structure, Studies in Generative Grammar, Mouton de Gruyter. 
 
-**Type of data:** Self-Paced Reading
+**Type of data:** self-paced reading, code (data analysis)
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/Chenetal2010LingEvidence.zip
 
@@ -221,7 +223,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Vasishth, S., Suckow, K., Lewis, R. L., & Kern, S. (2011). Short-term forgetting in sentence comprehension: Crosslinguistic evidence from head-final structures. Language and Cognitive Processes, 25(4). 
 
-**Type of data:** Self-Paced Reading, Eye Tracker 
+**Type of data:** self-paced reading, eye-tracking, code (data analysis)  
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/VSLK_LCP.zip
 
@@ -229,7 +231,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Beck, S., & Vasishth, S. (2009). Multiple Focus. Journal of Semantics.
 
-**Type of data:** Semantic Experiment
+**Type of data:** code (data analysis)
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/BeckVasishthJoS2009.zip
 
@@ -237,7 +239,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Boston, M. F., Hale, J. T., Patil, U., Kliegl, R., & Vasishth, S. (2008). Parsing costs as predictors of reading difficulty: An evaluation using the Potsdam Sentence Corpus. Journal of Eye Movement Research, 2(1).
 
-**Type of data:** Eye Tracking
+**Type of data:** eye-tracking, code (data analysis) 
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/JEMRSurprisal.zip 
 
@@ -245,7 +247,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Vasishth, S., Bruessow, S., Lewis, R. L., & Drenhaus, H. (2008). Processing Polarity: How the ungrammatical intrudes on the grammatical. Cognitive Science, 32(4). 
 
-**Type of data:** Eye Tracking, Computational Modeling
+**Type of data:** eye-tracking, code (simulation) 
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/VasishthBruessowetal2008CogSci.zip
 
@@ -253,7 +255,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Vasishth, S., & Lewis, R. L. (2006). Argument-head distance and processing complexity: Explaining both locality and antilocality effects. Language, 82(4). 
 
-**Type of data:** Self-Paced Reading
+**Type of data:** self-paced reading
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/VasishthLewis2006.zip
 
@@ -261,6 +263,6 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Lewis, R. L., & Vasishth, S. (2005). An activation-based model of sentence processing as skilled memory retrieval. Cognitive Science, 29.
 
-**Type of data:** Computational Modeling
+**Type of data:** computational model, reading times 
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/LewisVasishthModel05.tar.gz
