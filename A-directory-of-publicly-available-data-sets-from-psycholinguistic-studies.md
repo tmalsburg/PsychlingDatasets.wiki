@@ -247,7 +247,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Reference:** Vasishth, S., Bruessow, S., Lewis, R. L., & Drenhaus, H. (2008). Processing Polarity: How the ungrammatical intrudes on the grammatical. Cognitive Science, 32(4). 
 
-**Type of data:** eye-tracking, code (simulation) 
+**Type of data:** eye-tracking, computational model
 
 **Link:** http://www.ling.uni-potsdam.de/~vasishth/code/VasishthBruessowetal2008CogSci.zip
 
