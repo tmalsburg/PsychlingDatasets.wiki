@@ -111,7 +111,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** Computational Modeling, Aphasia
 
-**Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
+**Link:** http://cogsci.uni-osnabrueck.de/~upatil/src/Patil-EtAl-2014-AphasiaModels.zip
 
 ---
 
@@ -119,7 +119,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** Computational Modeling 
 
-**Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
+**Link:** http://cogsci.uni-osnabrueck.de/~upatil/src/Reflexives-Data-Analysis.zip
 
 ---
 
@@ -127,7 +127,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** Self-Paced Reading, Eye Tracking
 
-**Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
+**Link:** http://www.ling.uni-potsdam.de/~vasishth/code/SafaviEtAl2016DataCode.zip
 
 ---
 
@@ -167,7 +167,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** Self-Paced Reading
 
-**Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
+**Link:** http://www.ling.uni-potsdam.de/~vasishth/code/HusainEtAl2014PLoSONE.zip
 
 ---
 
@@ -175,7 +175,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** Self-Paced Reading
 
-**Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
+**Link:** http://www.ling.uni-potsdam.de/~vasishth/code/PLoSOneVasishthetaldata.zip
 
 ---
 
@@ -183,7 +183,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** Self-Paced Reading 
 
-**Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
+**Link:** http://www.ling.uni-potsdam.de/~vasishth/code/KeshtiariVasishthJLM2013.zip
 
 ---
 
@@ -191,7 +191,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** Eye Tracker
 
-**Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
+**Link:** http://www.ling.uni-potsdam.de/~vasishth/code/McCurdyetalJEMRdata.zip
 
 ---
 
@@ -199,7 +199,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** 
 
-**Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
+**Link:** http://www.ling.uni-potsdam.de/~vasishth/code/VasishthShaherSrinivasan2012JSAL.zip
 
 ---
 
@@ -215,7 +215,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** Self-Paced Reading
 
-**Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
+**Link:** http://www.ling.uni-potsdam.de/~vasishth/code/Chenetal2010LingEvidence.zip
 
 ---
 
@@ -223,7 +223,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** Self-Paced Reading, Eye Tracker 
 
-**Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
+**Link:** http://www.ling.uni-potsdam.de/~vasishth/code/VSLK_LCP.zip
 
 ---
 
@@ -231,7 +231,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** Semantic Experiment
 
-**Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
+**Link:** http://www.ling.uni-potsdam.de/~vasishth/code/BeckVasishthJoS2009.zip
 
 ---
 
@@ -247,7 +247,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** Eye Tracking, Computational Modeling
 
-**Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
+**Link:** http://www.ling.uni-potsdam.de/~vasishth/code/VasishthBruessowetal2008CogSci.zip
 
 ---
 
@@ -255,7 +255,7 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** Self-Paced Reading
 
-**Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
+**Link:** http://www.ling.uni-potsdam.de/~vasishth/code/VasishthLewis2006.zip
 
 ---
 
@@ -263,4 +263,4 @@ Entries are separated by a horzontal rule (`---`).
 
 **Type of data:** Computational Modeling
 
-**Link:** http://www.ling.uni-potsdam.de/~vasishth/publications.html
+**Link:** http://www.ling.uni-potsdam.de/~vasishth/code/LewisVasishthModel05.tar.gz
