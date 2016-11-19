@@ -28,6 +28,14 @@ Entries are separated by a horzontal rule (`---`).
 
 ## Entries
 
+**Reference:** White, A. S., D. Reisinger, K. Sakaguchi, T. Vieira, S. Zhang, R. Rudinger, K. Rawlins, & B. Van Durme. (2016). [Universal decompositional semantics on universal dependencies](http://aclweb.org/anthology/D/D16/D16-1177.pdf). In *Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing*, 1713–1723, Association for Computational Linguistics.
+
+**Type of data:** inference likelihood judgments, veridicality judgments, word sense judgments 
+
+**Link:** https://github.com/aaronstevenwhite/UniversalDecompositionalSemantics
+
+---
+
 **Reference:** von der Malsburg, T., & Angele, B. (2016). False positives and other statistical errors in standard analyses of eye movements in reading. Journal of Memory and Language, (in press).
 
 **Type of data:** eye-tracking, reading, code (simulation, data analysis)
