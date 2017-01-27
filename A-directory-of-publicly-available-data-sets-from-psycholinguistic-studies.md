@@ -29,6 +29,14 @@ Entries are separated by a horizontal rule (`---`).
 
 ## Entries
 
+**Reference:** Gibson, E. & H. Wu (2013). [Processing Chinese relative clauses in context](http://www.tandfonline.com/doi/abs/10.1080/01690965.2010.536656). *Language and Cognitive Processes, 28*, 125-155.
+
+**Type of data:** self-paced reading
+
+**Link:** https://github.com/vasishth/NicenboimVasishthPart2/blob/master/gibsonwu2012data.txt
+
+---
+
 **Reference:** Politzer-Ahles, S. & R. Fiorentino (2013). [The Realization of Scalar Inferences: Context Sensitivity without Processing Cost](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0063943). *PLoS ONE, 8*, e63943.
 
 **Type of data:** self-paced reading, comprehension question accuracy
