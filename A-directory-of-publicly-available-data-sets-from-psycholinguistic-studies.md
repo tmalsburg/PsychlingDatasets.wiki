@@ -25,9 +25,17 @@ List of data types (feel free to extend if necessary):
 * event-related potentials
 * language: Spanish, German, English, ...
 
-Entries are separated by a horzontal rule (`---`).
+Entries are separated by a horizontal rule (`---`).
 
 ## Entries
+
+**Reference:** Politzer-Ahles, S. & R. Fiorentino (2013). [The Realization of Scalar Inferences: Context Sensitivity without Processing Cost](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0063943). *PLoS ONE, 8*, e63943.
+
+**Type of data:** self-paced reading, comprehension question accuracy
+
+**Link:** http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0063943#s5 (File S2)
+
+---
 
 **Reference:** Politzer-Ahles, S., K. Schluter, K. Wu, & D. Almeida (2016). [Asymmetries in the perception of Mandarin tones: evidence from mismatch negativity](http://psycnet.apa.org/journals/xhp/42/10/1547.html). *Journal of Experimental Psychology: Human Perception and Performance, 42*, 1547-1570.
 
