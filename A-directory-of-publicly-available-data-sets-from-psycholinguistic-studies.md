@@ -22,11 +22,20 @@ List of data types (feel free to extend if necessary):
 * rapid automatized naming
 * computational model
 * reading (times) 
+* event-related potentials
 * language: Spanish, German, English, ...
 
 Entries are separated by a horzontal rule (`---`).
 
 ## Entries
+
+**Reference:** Politzer-Ahles, S., K. Schluter, K. Wu, & D. Almeida (2016). [Asymmetries in the perception of Mandarin tones: evidence from mismatch negativity](http://psycnet.apa.org/journals/xhp/42/10/1547.html). *Journal of Experimental Psychology: Human Perception and Performance, 42*, 1547-1570.
+
+**Type of data:** preprocessed ERP averages
+
+**Link:** http://supp.apa.org/psycarticles/supplemental/xhp0000242/xhp0000242_supp.html ('Supp3.zip')
+
+---
 
 **Reference:** White, A. S., D. Reisinger, K. Sakaguchi, T. Vieira, S. Zhang, R. Rudinger, K. Rawlins, & B. Van Durme. (2016). [Universal decompositional semantics on universal dependencies](http://aclweb.org/anthology/D/D16/D16-1177.pdf). In *Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing*, 1713–1723, Association for Computational Linguistics.
 
