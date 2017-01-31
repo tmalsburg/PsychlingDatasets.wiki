@@ -29,6 +29,14 @@ Entries are separated by a horizontal rule (`---`).
 
 ## Entries
 
+**Reference:** Politzer-Ahles, S. (ms.). [Self-paced reading experiment on SOME and MOST](https://osf.io/7swt2/). unpublished manuscript.
+
+**Type of data:** self-paced reading, Likert scale acceptability judgments
+
+**Link:** https://osf.io/7swt2/
+
+---
+
 **Reference:** Gibson, E. & H. Wu (2013). [Processing Chinese relative clauses in context](http://www.tandfonline.com/doi/abs/10.1080/01690965.2010.536656). *Language and Cognitive Processes, 28*, 125-155.
 
 **Type of data:** self-paced reading
