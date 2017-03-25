@@ -29,6 +29,14 @@ Entries are separated by a horizontal rule (`---`).
 
 ## Entries
 
+**Reference:** Nieuwland, M., Politzer-Ahles, S., Heyselaar, E., Segaert, K., Darley, E., Kazanina, K., Von Grebmer Zu Wolfsthurn, S., Bartolozzi, F., Kogan, V., Ito, A., Mézière, D., Barr, D., Rousselet, G., Ferguson, H., Busch-Moreno, S., Fu, X., Tuomainen, J., Kulakova, E., Husband, E., Donaldson, D., Kohút, Z., Rueschemeyer, S., Huettig, F. (ms.). [Limits on prediction in language comprehension: A multi-lab failure to replicate evidence for probabilistic pre-activation of phonology](http://biorxiv.org/content/early/2017/02/25/111807). *bioRxiv* preprint.
+
+**Type of data:** single-trial ERP amplitudes (from single time window and channel selection)
+
+**Link:** https://osf.io/eyzaq/
+
+---
+
 **Reference:** Politzer-Ahles, S. (ms.). [Self-paced reading experiment on SOME and MOST](https://osf.io/7swt2/). unpublished manuscript.
 
 **Type of data:** self-paced reading, Likert scale acceptability judgments
