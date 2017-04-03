@@ -29,6 +29,14 @@ Entries are separated by a horizontal rule (`---`).
 
 ## Entries
 
+**Reference:** Politzer-Ahles, S., Xiang, M., & Almeida, D. (2017). ["Before" and "after": Investigating the relationship between temporal connectives and chronological ordering using event-related potentials](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0175199). *PLoS ONE, 8*, e63943.
+
+**Type of data:** ERP (averages and raw continuous data)
+
+**Link:** https://osf.io/gevfz/
+
+---
+
 **Reference:** Nieuwland, M., Politzer-Ahles, S., Heyselaar, E., Segaert, K., Darley, E., Kazanina, K., Von Grebmer Zu Wolfsthurn, S., Bartolozzi, F., Kogan, V., Ito, A., Mézière, D., Barr, D., Rousselet, G., Ferguson, H., Busch-Moreno, S., Fu, X., Tuomainen, J., Kulakova, E., Husband, E., Donaldson, D., Kohút, Z., Rueschemeyer, S., Huettig, F. (ms.). [Limits on prediction in language comprehension: A multi-lab failure to replicate evidence for probabilistic pre-activation of phonology](http://biorxiv.org/content/early/2017/02/25/111807). *bioRxiv* preprint.
 
 **Type of data:** single-trial ERP amplitudes (from single time window and channel selection)
