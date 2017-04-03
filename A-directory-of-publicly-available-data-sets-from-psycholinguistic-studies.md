@@ -29,7 +29,7 @@ Entries are separated by a horizontal rule (`---`).
 
 ## Entries
 
-**Reference:** Politzer-Ahles, S., Xiang, M., & Almeida, D. (2017). ["Before" and "after": Investigating the relationship between temporal connectives and chronological ordering using event-related potentials](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0175199). *PLoS ONE, 8*, e63943.
+**Reference:** Politzer-Ahles, S., Xiang, M., & Almeida, D. (2017). ["Before" and "after": Investigating the relationship between temporal connectives and chronological ordering using event-related potentials](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0175199). *PLoS ONE, 12*(4), e017519.
 
 **Type of data:** ERP (averages and raw continuous data)
 
