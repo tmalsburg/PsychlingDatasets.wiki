@@ -31,9 +31,9 @@ Entries are separated by a horizontal rule (`---`).
 
 **Reference:** Haendler, Y., Kliegl, R. & Adani, F. (2015). Discourse accessibility constraints in children's processing of object relative clauses. Frontiers in Psychology 6:860.
 
-** Type of data:** Looking-while-listening eye-tracking data
+**Type of data:** Looking-while-listening eye-tracking data
 
-** Link:** https://github.com/yhaendler/Haendler-Kliegl-Adani-2015
+**Link:** https://github.com/yhaendler/Haendler-Kliegl-Adani-2015
 
 ---
 
