@@ -21,9 +21,8 @@ List of data types (feel free to extend if necessary):
 * working-memory capacity
 * rapid automatized naming
 * computational model
-* reading (times) 
 * event-related potentials
-* language: Spanish, German, English, ...
+* language: Spanish, German, English, Cantonese, Mandarin, ...
 
 Entries are separated by a horizontal rule (`---`).
 
