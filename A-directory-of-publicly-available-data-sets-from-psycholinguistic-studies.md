@@ -36,7 +36,7 @@ Entries are separated by a horizontal rule (`---`).
 
 ---
 
-**Reference:** Cheung, C., Politzer-Ahles, S., Hwang, H., Chui, R., Leung, M., & Tang, T. (in press). [Comprehension of presuppositions in school-age Cantonese-speaking children with and without autism spectrum disorders](http://www.tandfonline.com/doi/abs/10.1080/02699206.2017.1296024?journalCode=iclp20). *Clinical Linguistics and Phonetics*.
+**Reference:** Cheung, C., Politzer-Ahles, S., Hwang, H., Chui, R., Leung, M., & Tang, T. (2017). [Comprehension of presuppositions in school-age Cantonese-speaking children with and without autism spectrum disorders](http://www.tandfonline.com/doi/abs/10.1080/02699206.2017.1296024?journalCode=iclp20). *Clinical Linguistics and Phonetics, 31*, 557-572.
 
 **Type of data:** Offline judgments (children)
 
