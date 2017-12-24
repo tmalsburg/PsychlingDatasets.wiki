@@ -28,6 +28,14 @@ Entries are separated by a horizontal rule (`---`).
 
 ## Entries
 
+**Reference:** Haendler, Y., & Adani, F. (accepted). Testing the effect of an arbitrary subject pronoun on relative clause comprehension: A study with Hebrew-speaking children. Journal of Child Language.
+
+**Type of data:** Response accuracy data
+
+**Link:** https://osf.io/km8pe/
+
+---
+
 **Reference:** Haendler, Y., Kliegl, R. & Adani, F. (2015). Discourse accessibility constraints in children's processing of object relative clauses. Frontiers in Psychology 6:860.
 
 **Type of data:** Looking-while-listening eye-tracking data
