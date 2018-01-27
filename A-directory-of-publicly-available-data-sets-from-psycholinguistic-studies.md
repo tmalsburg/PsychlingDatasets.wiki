@@ -28,6 +28,14 @@ Entries are separated by a horizontal rule (`---`).
 
 ## Entries
 
+**Reference:** Politzer-Ahles, S., & Husband, E. (2018). [Eye movement evidence for context-sensitive derivation of scalar inferences](https://www.collabra.org/article/10.1525/collabra.100/). *Collabra: Psychology, 4*, 3.
+
+**Type of data:** Eye-tracking while reading, and accuracy.
+
+**Link:** https://www.collabra.org/article/10.1525/collabra.100/
+
+---
+
 **Reference:** Haendler, Y., & Adani, F. (accepted). Testing the effect of an arbitrary subject pronoun on relative clause comprehension: A study with Hebrew-speaking children. Journal of Child Language.
 
 **Type of data:** Response accuracy data
