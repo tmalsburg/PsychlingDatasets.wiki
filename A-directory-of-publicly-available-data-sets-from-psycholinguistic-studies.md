@@ -28,6 +28,14 @@ Entries are separated by a horizontal rule (`---`).
 
 ## Entries
 
+**Reference:** Chen, I., Huang, C., & Politzer-Ahles, S. (2018). [Determining the types of contrasts: the influences of prosody on pragmatic inferences](https://www.frontiersin.org/articles/10.3389/fpsyg.2018.02110/full). *Frontiers in Psychology, 9*, 2110.
+
+**Type of data:** Offline binary judgments
+
+**Link:** https://osf.io/nsgfv/
+
+---
+
 **Reference:** Politzer-Ahles, S., & Husband, E. (2018). [Eye movement evidence for context-sensitive derivation of scalar inferences](https://www.collabra.org/article/10.1525/collabra.100/). *Collabra: Psychology, 4*, 3.
 
 **Type of data:** Eye-tracking while reading, and accuracy.
