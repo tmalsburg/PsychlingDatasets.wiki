@@ -35,6 +35,8 @@ Entries are separated by a horizontal rule (`---`).
 
 **Link:** https://osf.io/dnbuk/
 
+---
+
 **Reference:** Politzer-Ahles, S., & Pan, L. (2019). [Skilled musicians are indeed subject to the McGurk effect](https://royalsocietypublishing.org/doi/10.1098/rsos.181868). *Royal Society Open Science, 6*, 181868.
 
 **Type of data:** Offline binary judgments
