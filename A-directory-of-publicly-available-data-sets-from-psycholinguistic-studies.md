@@ -22,6 +22,7 @@ List of data types (feel free to extend if necessary):
 * rapid automatized naming
 * computational model
 * event-related potentials
+* mouse tracking
 * language: Spanish, German, English, Cantonese, Mandarin, ...
 
 Entries are separated by a horizontal rule (`---`).
