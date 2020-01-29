@@ -29,6 +29,14 @@ Entries are separated by a horizontal rule (`---`).
 
 ## Entries
 
+**Reference:** Politzer-Ahles, S., Lee, K. & Shen, L. (2020). [Ganong effects for frequency may not be robust](https://asa.scitation.org/doi/full/10.1121/10.0000562). *JASA Express Letters, 147*, EL37-EL42.
+
+**Type of data:** 2-alternative forced choice and reaction time
+
+**Link:** https://osf.io/8y94s/
+
+---
+
 **Reference:** Roettger, T. B., & Franke, Michael. (2019). [Evidential Strength of Intonational Cues and Rational Adaptation to (Un‐)Reliable Intonation](https://onlinelibrary.wiley.com/doi/abs/10.1111/cogs.12745). *Cognitive Science, 43(7)*, e12745.
 
 **Type of data:** Mouse tracking data
