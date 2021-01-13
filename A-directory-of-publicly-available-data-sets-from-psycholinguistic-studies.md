@@ -30,6 +30,7 @@ Entries are separated by a horizontal rule (`---`).
 ## Entries
 
 **Reference:** Bhattasali, S., Brennan, J., Luh, W.-M., Franzluebber, B., and Hale, J. (2020). [The Alice datasets: fmri & eeg observations of natural language comprehension.](https://www.aclweb.org/anthology/2020.lrec-1.15/) In Proceedings of the 12th International Language Resources and Evaluation Conference (LREC 2020).
+
 **Type of data:** fMRI, event-related potentials
 
 **Link**: [fMRI](https://openneuro.org/datasets/ds002322/versions/1.0.4), [EEG](https://deepblue.lib.umich.edu/data/concern/data_sets/bg257f92t?locale=en)
