@@ -29,6 +29,13 @@ Entries are separated by a horizontal rule (`---`).
 
 ## Entries
 
+**Reference:** Bhattasali, S., Brennan, J., Luh, W.-M., Franzluebber, B., and Hale, J. (2020). [The Alice datasets: fmri & eeg observations of natural language comprehension.](https://www.aclweb.org/anthology/2020.lrec-1.15/) In Proceedings of the 12th International Language Resources and Evaluation Conference (LREC 2020).
+**Type of data:** fMRI, event-related potentials
+
+**Link**: [fMRI](https://openneuro.org/datasets/ds002322/versions/1.0.4), [EEG](https://deepblue.lib.umich.edu/data/concern/data_sets/bg257f92t?locale=en)
+
+---
+
 **Reference:** Politzer-Ahles, S., Lee, K. & Shen, L. (2020). [Ganong effects for frequency may not be robust](https://asa.scitation.org/doi/full/10.1121/10.0000562). *JASA Express Letters, 147*, EL37-EL42.
 
 **Type of data:** 2-alternative forced choice and reaction time
