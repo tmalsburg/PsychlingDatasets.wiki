@@ -33,7 +33,10 @@ Entries are separated by a horizontal rule (`---`).
 
 **Type of data:** fMRI, event-related potentials
 
-**Link**: [fMRI](https://openneuro.org/datasets/ds002322/versions/1.0.4), [EEG](https://deepblue.lib.umich.edu/data/concern/data_sets/bg257f92t?locale=en)
+**Link**: 
+
+- fMRI: https://openneuro.org/datasets/ds002322/
+- EEG: https://deepblue.lib.umich.edu/data/concern/data_sets/bg257f92t
 
 ---
 
