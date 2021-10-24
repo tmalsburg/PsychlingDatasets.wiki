@@ -23,11 +23,30 @@ List of data types (feel free to extend if necessary):
 * computational model
 * event-related potentials
 * mouse tracking
+* lexical decision reaction times
 * language: Spanish, German, English, Cantonese, Mandarin, ...
 
 Entries are separated by a horizontal rule (`---`).
 
 ## Entries
+
+---
+
+**Reference:** Bakhtiar, M., Mokhlesin, M., Pattamadilok, C., Politzer-Ahles, S., & Zhang, C. (2021). [The effect of orthographic transparency on auditory word recognition across the development of reading proficiency](https://www.frontiersin.org/articles/10.3389/fpsyg.2021.691989/full). *Frontiers in Psychology, 12*, 3129.
+
+**Type of data:** lexical decision reaction times
+
+**Link:** https://osf.io/y5tvx/
+
+---
+
+**Reference:** Politzer-Ahles, S., Lin, J., Pan, L., & Lee, K. (2021). [N400 evidence that the early stages of lexical access ignore knowledge about phonological alternations.](https://journals.sagepub.com/doi/full/10.1177/00238309211020026). *Language and Speech*.
+
+**Type of data:** event-related potentials
+
+**Link:** https://osf.io/fhsn4/, https://osf.io/c8qv9/
+
+---
 
 **Reference:** Bhattasali, S., Brennan, J., Luh, W.-M., Franzluebber, B., and Hale, J. (2020). [The Alice datasets: fmri & eeg observations of natural language comprehension.](https://www.aclweb.org/anthology/2020.lrec-1.15/) In Proceedings of the 12th International Language Resources and Evaluation Conference (LREC 2020).
 
