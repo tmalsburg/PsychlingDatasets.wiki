@@ -40,7 +40,7 @@ Entries are separated by a horizontal rule (`---`).
 
 ---
 
-**Reference:** Politzer-Ahles, S., Lin, J., Pan, L., & Lee, K. (2021). [N400 evidence that the early stages of lexical access ignore knowledge about phonological alternations.](https://journals.sagepub.com/doi/full/10.1177/00238309211020026). *Language and Speech*.
+**Reference:** Politzer-Ahles, S., Lin, J., Pan, L., & Lee, K. (2021). [N400 evidence that the early stages of lexical access ignore knowledge about phonological alternations](https://journals.sagepub.com/doi/full/10.1177/00238309211020026). *Language and Speech*.
 
 **Type of data:** event-related potentials
 
