@@ -48,6 +48,22 @@ Entries are separated by a horizontal rule (`---`).
 
 ---
 
+**Reference:** Xue, W., Liu, M., & Politzer-Ahles, S. (2021). [Processing of complement coercion with aspectual verbs in Mandarin Chinese: evidence from a self-paced reading study](https://www.frontiersin.org/articles/10.3389/fpsyg.2021.643571/full). *Frontiers in Psychology, 12*, 1973.
+
+**Type of data:** self-paced reading
+
+**Link:** https://osf.io/wd2g7
+
+---
+
+**Reference:** Politzer-Ahles, S., & Im, S. (2020). [Mismatch negativity is not always modulated by lexicality](https://www.frontiersin.org/articles/10.3389/fnhum.2020.556457/full). *Frontiers in Human Neuroscience, 14*, 459.
+
+**Type of data:** event-related potentials
+
+**Link:** https://osf.io/f4rnw/
+
+---
+
 **Reference:** Bhattasali, S., Brennan, J., Luh, W.-M., Franzluebber, B., and Hale, J. (2020). [The Alice datasets: fmri & eeg observations of natural language comprehension.](https://www.aclweb.org/anthology/2020.lrec-1.15/) In Proceedings of the 12th International Language Resources and Evaluation Conference (LREC 2020).
 
 **Type of data:** fMRI, event-related potentials
